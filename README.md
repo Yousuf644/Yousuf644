@@ -1,4 +1,3 @@
-## Hi there 👋
 <!-- SECTION G: VISITOR COUNTER -->
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Yousuf644&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
@@ -29,7 +28,6 @@ I'm a final-year B.Tech student who loves turning ideas into working products �
 - 📸 Sharing my journey and builds through content on YouTube, Medium & Instagram
 - ⚡ Fun fact: I'd rather refactor a working feature than leave messy code alone
 
-> ⚠️ **Note:** Add your actual content links below — placeholders marked `#` need to be replaced with your real YouTube, Medium, Instagram, LinkedIn, and Portfolio URLs.
 
 ---
 
@@ -66,14 +64,13 @@ I'm a final-year B.Tech student who loves turning ideas into working products �
 ## 🌐 Connect With Me
 
 <p>
-  <a href="#"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  
   <a href="#"><img src="https://img.shields.io/badge/Medium-Follow-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-yousuf-furqan-4721a42a4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
-> Replace each `href="#"` above with your real profile URLs. Subscriber/follower counts aren't reliably available as live badges without a third-party API key, so I left them as static "Subscribe/Follow" badges — let me know if you want a specific counter service wired in.
 
 ---
 
@@ -103,9 +100,3 @@ I'm a final-year B.Tech student who loves turning ideas into working products �
 I'm always open to collaborating on interesting full-stack or AI/ML projects, or chatting about competitive programming. Reach out through any of the links above — always happy to connect!
 
 <p align="center"><i>Thanks for stopping by — don't forget to ⭐ a repo you like!</i></p>
-<!--
-**Yousuf644/Yousuf644** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-
