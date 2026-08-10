@@ -1,102 +1,190 @@
-<!-- SECTION G: VISITOR COUNTER -->
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Yousuf644&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-</p>
+<!-- ========================= HEADER ========================= -->
 
-<!-- SECTION A: ANIMATED HEADER -->
-<img src="https://raw.githubusercontent.com/Platane/Platane/output/github-contribution-grid-snake.svg" width="0" height="0" style="display:none" />
+<div align="center">
 
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="100">
-</p>
+# 👋 Hi, I'm Mohammed Yousuf Furqan
 
-<h1 align="center">Hi there, I'm Mohd Yusuf 👋</h1>
+### AI/ML Enthusiast • Full-Stack Developer • B.Tech Student
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI%2FML+Enthusiast;Building+InterviewAI+%F0%9F%9A%80;B.Tech+Final+Year+Student" alt="Typing SVG" />
-</p>
+<a href="https://github.com/Yousuf644">
+  <img src="https://komarev.com/ghpvc/?username=Yousuf644&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</a>
+
+<a href="https://github.com/Yousuf644?tab=followers">
+  <img src="https://img.shields.io/github/followers/Yousuf644?label=Followers&style=flat" alt="GitHub Followers"/>
+</a>
+
+<a href="https://github.com/Yousuf644?tab=repositories">
+  <img src="https://img.shields.io/github/stars/Yousuf644?affiliations=OWNER&style=flat&label=Stars" alt="GitHub Stars"/>
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+AI-powered+applications;Exploring+Machine+Learning+%26+Data+Science;Developing+Full-Stack+Web+Applications;Learning+by+Building+Real-World+Projects" alt="Typing SVG" />
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-I'm a final-year B.Tech student who loves turning ideas into working products — from full-stack web apps to AI-powered tools. Currently building **InterviewAI**, an AI-driven interview preparation platform, as my major project.
+I'm a final-year **B.Tech student** passionate about building practical software solutions using **Artificial Intelligence, Machine Learning and Full-Stack Development**.
 
-- 🔭 Currently building **InterviewAI** — an AI-powered interview prep platform
-- 🌱 Exploring AI/ML applications and full-stack architecture
-- 💡 Enjoy solving competitive programming problems and optimizing solutions
-- 📸 Sharing my journey and builds through content on YouTube, Medium & Instagram
-- ⚡ Fun fact: I'd rather refactor a working feature than leave messy code alone
+I enjoy turning ideas into working applications — from AI-powered interview platforms to machine-learning projects and data-driven applications.
 
+- 🔭 Currently building **AI-powered applications and full-stack projects**
+- 🤖 Exploring **AI/ML, NLP and Data Science**
+- 🌐 Building applications using **JavaScript, Node.js, Express.js and MongoDB**
+- 📊 Interested in **Machine Learning, Data Analytics and real-world data**
+- 💡 I enjoy solving problems and continuously improving my development skills
+- 🚀 Goal: Build scalable software products that solve real-world problems
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 Featured Projects
 
-**Frontend**
+## 🎯 AI Interview Preparation Tool
+
+> An AI-powered interview preparation platform designed to simulate realistic interview experiences.
+
+**Key Features**
+
+- 🔐 User registration and JWT authentication
+- 🤖 AI-generated interview questions
+- 🎤 Structured interview simulation
+- 📊 AI-powered answer evaluation
+- 📈 Performance analytics dashboard
+- 📝 Interview history and progress tracking
+- ☁️ Cloud deployment
+
+**Tech Stack**
+
+`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `OpenRouter API`
+
+🔗 **Repository:**  
+https://github.com/Yousuf644/Ai-based-interview-prep-tool
+
+🌐 **Live Demo:**  
+https://ai-based-interview-prep-tool.vercel.app/login.html
+
+---
+
+## 🌍 AirQ — AI/ML Air Quality Downscaling
+
+> A machine-learning project focused on downscaling satellite-based air quality information to produce higher-resolution air-quality maps.
+
+**Focus Areas**
+
+- 🛰️ Satellite-based environmental data
+- 🌫️ Air-quality mapping
+- 🤖 AI/ML-based spatial downscaling
+- 📊 Data processing and visualization
+- 🗺️ High-resolution air-quality representation
+
+**Tech Stack**
+
+`JavaScript` `TypeScript` `HTML` `CSS` `AI/ML` `Satellite Data`
+
+🔗 **Repository:**  
+https://github.com/Yousuf644/AirQ
+
+---
+
+## 📰 Fake News Detection Using Machine Learning
+
+> A machine-learning project that analyzes news content and predicts whether information is likely to be real or fake.
+
+**Focus Areas**
+
+- 🧹 Text preprocessing
+- 🔤 Natural Language Processing
+- 🤖 Machine Learning classification
+- 📊 Model evaluation
+- 📰 Fake-news prediction
+
+**Tech Stack**
+
+`Python` `Machine Learning` `NLP` `Pandas` `NumPy` `Scikit-learn`
+
+🔗 **Repository:**  
+https://github.com/Yousuf644/Fake-news-Detection-Using-Machine-Learning
+
+---
+
+## 🏥 Hospital Management System
+
+> A Java-based application for managing hospital-related operations and information.
+
+**Tech Stack**
+
+`Java` `MySQL`
+
+🔗 **Repository:**  
+https://github.com/Yousuf644/Hospital-Managment-System
+
+---
+
+# 🛠️ Technical Skills
+
+## 💻 Programming Languages
+
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
 </p>
 
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
-
-**Tools & Platforms**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anthropic%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-> ✏️ Add or remove badges above to match your real stack — this is a starter set based on your recent projects (InterviewAI, fake news detector).
-
----
-
-## 🌐 Connect With Me
+## 🤖 AI / Machine Learning
 
 <p>
-  
-  <a href="#"><img src="https://img.shields.io/badge/Medium-Follow-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mohammed-yousuf-furqan-4721a42a4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
 
+`Machine Learning` `NLP` `AI` `Data Science` `Pandas` `NumPy` `Scikit-learn`
+
+## 🌐 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
+</p>
+
+## ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+`REST APIs` `JWT Authentication`
+
+## 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+## ☁️ Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+</p>
+
+`Render` `MongoDB Atlas` `OpenRouter`
 
 ---
 
-## 📊 GitHub Stats
+# 📚 Currently Learning
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yousuf644&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yousuf644&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yousuf644&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Yousuf644&theme=darkhub&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to collaborating on interesting full-stack or AI/ML projects, or chatting about competitive programming. Reach out through any of the links above — always happy to connect!
-
-<p align="center"><i>Thanks for stopping by — don't forget to ⭐ a repo you like!</i></p>
+```text
+Artificial Intelligence
+        ↓
+Machine Learning
+        ↓
+Natural Language Processing
+        ↓
+Data Science
+        ↓
+Cloud & Deployment
+        ↓
+Building Production-Ready Applications
